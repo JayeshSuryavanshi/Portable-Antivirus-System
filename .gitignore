@@ -1,52 +1,7 @@
-# Build results
+# Build output
 [Bb]in/
 [Oo]bj/
-[Dd]ebug/
-[Dd]ebugPublic/
-[Rr]elease/
-[Rr]eleases/
-x64/
-x86/
-[Ww][Ii][Nn]32/
-[Aa][Rr][Mm]/
-[Aa][Rr][Mm]64/
-build/
-bld/
-[Ll]og/
-[Ll]ogs/
-
-# Visual Studio / MSBuild
-.vs/
 *.user
-*.suo
-*.userosscache
-*.sln.docstates
-*.userprefs
-*.tlog
-*.cache
-*.GenerateResource.Cache
-*.vbprojResolveAssemblyReference.cache
-*.FileListAbsolute.txt
 
-# Build / compiled output
-*.exe
-*.dll
-*.pdb
-*.obj
-*.o
-*.tmp
-*.tmp_proj
-*.vshost.exe
-*.vshost.exe.config
-*.vshost.exe.manifest
-
-# ReSharper / Rider
-_ReSharper*/
-*.[Rr]e[Ss]harper
-*.DotSettings.user
-
-# OS files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-desktop.ini
+# Note: real malware samples must NOT be committed.
+# For scanner testing, use the harmless EICAR test string instead.
