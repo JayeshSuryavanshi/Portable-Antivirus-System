@@ -23,20 +23,20 @@ Application configuration and logs are stored under `C:\Portable Antivirus\Antiv
 All features below are implemented in the source code (`Form1.vb`, `Form2.vb`, `Module1.vb`):
 
 - **Three scan modes**
-  - **Full Scan** – walks every available drive on the machine.
-  - **Quick Scan** – scans common user locations (Desktop, Favorites, Local AppData, My Documents, My Music, My Pictures).
-  - **Custom Scan** – scans a folder you choose via a folder browser dialog.
-- **Signature (MD5 hash) detection** – each scanned file's MD5 hash is matched against the loaded virus-definition list.
-- **Background scanning** – scanning runs on a `BackgroundWorker` so the UI stays responsive, with progress bars, current-file details (name, location, size, extension), elapsed time, and detected-file count. Scans can be cancelled mid-run.
-- **Real-time protection** – a `FileSystemWatcher` monitors drives for created/changed/renamed files and hashes them on the fly; can be toggled on/off.
-- **Quarantine / removal report** – a report view lists detected infected files; you can delete selected files or all of them.
-- **Automatic delete** – an optional mode that automatically deletes detected infected files.
-- **File-extension exclusions** – choose extensions (or specific files) to skip during scans; the exclusion list is persisted and editable in the Options window.
-- **Hide / Unhide data** – uses Windows `attrib` (via a generated `.bat`) to hide or unhide files in a chosen directory (useful against autorun/USB-style infections).
-- **Remove shortcut (.lnk) virus** – lists and deletes `.lnk` files in a chosen directory, a common cleanup for shortcut-virus infections.
-- **Scan logging** – each completed scan is appended to a log file (scan type, location, date, detected files); the log is viewable and clearable in-app.
-- **Update virus definitions** – import/replace `VirusDef.txt` from a chosen directory.
-- **System tray integration** – a `NotifyIcon` shows scanning progress and protection status (Protected / Vulnerable / Not Protected) with balloon tips.
+  - **Full Scan**: walks every available drive on the machine.
+  - **Quick Scan**: scans common user locations (Desktop, Favorites, Local AppData, My Documents, My Music, My Pictures).
+  - **Custom Scan**: scans a folder you choose via a folder browser dialog.
+- **Signature (MD5 hash) detection**: each scanned file's MD5 hash is matched against the loaded virus-definition list.
+- **Background scanning**: scanning runs on a `BackgroundWorker` so the UI stays responsive, with progress bars, current-file details (name, location, size, extension), elapsed time, and detected-file count. Scans can be cancelled mid-run.
+- **Real-time protection**: a `FileSystemWatcher` monitors drives for created/changed/renamed files and hashes them on the fly; can be toggled on/off.
+- **Quarantine / removal report**: a report view lists detected infected files; you can delete selected files or all of them.
+- **Automatic delete**: an optional mode that automatically deletes detected infected files.
+- **File-extension exclusions**: choose extensions (or specific files) to skip during scans; the exclusion list is persisted and editable in the Options window.
+- **Hide / Unhide data**: uses Windows `attrib` (via a generated `.bat`) to hide or unhide files in a chosen directory (useful against autorun/USB-style infections).
+- **Remove shortcut (.lnk) virus**: lists and deletes `.lnk` files in a chosen directory, a common cleanup for shortcut-virus infections.
+- **Scan logging**: each completed scan is appended to a log file (scan type, location, date, detected files); the log is viewable and clearable in-app.
+- **Update virus definitions**: import/replace `VirusDef.txt` from a chosen directory.
+- **System tray integration**: a `NotifyIcon` shows scanning progress and protection status (Protected / Vulnerable / Not Protected) with balloon tips.
 
 ## Tech Stack
 
